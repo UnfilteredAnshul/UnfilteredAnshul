@@ -36,8 +36,6 @@ jobs:
 
       - name: Capture and encode GIF
         run: node .github/scripts/capture-gif.js
-        env:
-          SITE_URL: https://buildwithanshul.vercel.app/skyline
 
       - name: Commit if changed
         run: |
@@ -47,6 +45,6 @@ jobs:
             exit 0
           fi
           git config user.name "Anshul Rajpal"
-          git config user.email "contact.unfiltered.anshul@gmail.com"
+          git config user.email "anshul091103@gmail.com"
           git commit -m "chore: refresh skyline GIF"
           git push
